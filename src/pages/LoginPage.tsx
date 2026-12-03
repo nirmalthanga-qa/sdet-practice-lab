@@ -183,6 +183,10 @@ export default function LoginPage() {
               setErrorMessage('');
             }}
           />
+
+          <p className="field-help">
+            Practice email: testuser@example.com
+          </p>
         </div>
 
         <div className="checkout-field">
@@ -204,6 +208,10 @@ export default function LoginPage() {
               setErrorMessage('');
             }}
           />
+
+          <p className="field-help">
+            Practice password: 123Test@
+          </p>
 
           <button
             className="clear-search-button"
