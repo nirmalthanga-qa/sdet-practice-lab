@@ -20,7 +20,8 @@ import { openApiDocument } from './docs/openapi.js';
 
 const app = express();
 
-const trustProxySetting = process.env.TRUST_PROXY_HOPS ?? '0';
+const trustProxySetting =
+  process.env.TRUST_PROXY_HOPS ?? (process.env.VERCEL ? '1' : '0');
 
 if (trustProxySetting !== '0' && trustProxySetting !== '1') {
   throw new Error('TRUST_PROXY_HOPS must be 0 or 1.');
@@ -265,6 +266,10 @@ if (serveWeb) {
   });
 }
 
-app.listen(port, host, () => {
-  console.log(`Application listening on ${host}:${port}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(port, host, () => {
+    console.log(`Application listening on ${host}:${port}`);
+  });
+}
+
+export default app;
