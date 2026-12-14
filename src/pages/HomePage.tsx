@@ -63,12 +63,12 @@ export default function HomePage() {
 
           <a
             className="primary-link"
-            href="https://sdet-learning-hub.vercel.app/"
+            href="https://nextgenqe.nirmal-thanga.com/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Visit SDET Learning Hub (opens in a new tab)"
+            aria-label="Visit NextGen QA (opens in a new tab)"
           >
-            Visit SDET Learning Hub <span aria-hidden="true">↗</span>
+            Visit NextGen QA <span aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
