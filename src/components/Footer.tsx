@@ -14,7 +14,7 @@ export default function Footer() {
           Nirmal Kumar
         </a>
         {" · "}
-        Senior SDET | AI-Driven Quality Engineer
+        Senior Quality Engineer / SDET
       </p>
     </footer>
   );
