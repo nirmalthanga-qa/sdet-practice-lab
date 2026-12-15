@@ -12,9 +12,8 @@ export default function Footer() {
           aria-label="Nirmal Kumar personal portfolio"
         >
           Nirmal Kumar
-        </a>
-        {" · "}
-        Senior Quality Engineer / SDET
+        </a>{" "}
+        using AI-assisted workflows
       </p>
     </footer>
   );
